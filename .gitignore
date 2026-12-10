@@ -22,3 +22,10 @@ __pycache__/
 # Ignore intermediate trained models
 models/*.keras
 !models/freshvision_efficientnet_finetuned.keras
+
+# Exclude outdated dataset reports
+reports/cross_class_conflict_summary.csv
+reports/dataset_class_distribution.csv
+reports/dataset_class_distribution.png
+reports/dataset_summary.json
+reports/dataset_validation_report.txt
