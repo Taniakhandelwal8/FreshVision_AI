@@ -1,0 +1,24 @@
+﻿# Python virtual environments
+venv/
+venv_old/
+.venv/
+
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+
+# Ignore intermediate trained models
+models/*.keras
+!models/freshvision_efficientnet_finetuned.keras

@@ -1,0 +1,26 @@
+                   precision    recall  f1-score   support
+
+      Fresh_Apple     0.8889    1.0000    0.9412         8
+     Fresh_Banana     1.0000    1.0000    1.0000         8
+ Fresh_Bellpepper     0.8750    0.8750    0.8750         8
+     Fresh_Carrot     0.8000    0.5000    0.6154         8
+   Fresh_Cucumber     1.0000    0.8750    0.9333         8
+      Fresh_Mango     0.6154    1.0000    0.7619         8
+     Fresh_Orange     0.7500    0.7500    0.7500         8
+     Fresh_Potato     0.8000    1.0000    0.8889         8
+ Fresh_Strawberry     1.0000    0.8750    0.9333         8
+     Fresh_Tomato     1.0000    0.6250    0.7692         8
+     Rotten_Apple     0.5833    0.8750    0.7000         8
+    Rotten_Banana     1.0000    1.0000    1.0000         8
+Rotten_Bellpepper     0.8750    0.8750    0.8750         8
+    Rotten_Carrot     0.6364    0.8750    0.7368         8
+  Rotten_Cucumber     0.8750    0.8750    0.8750         8
+     Rotten_Mango     1.0000    0.8750    0.9333         8
+    Rotten_Orange     0.8750    0.8750    0.8750         8
+    Rotten_Potato     0.7500    0.3750    0.5000         8
+Rotten_Strawberry     0.8000    1.0000    0.8889         8
+    Rotten_Tomato     1.0000    0.5000    0.6667         8
+
+         accuracy                         0.8313       160
+        macro avg     0.8562    0.8313    0.8259       160
+     weighted avg     0.8562    0.8313    0.8259       160
