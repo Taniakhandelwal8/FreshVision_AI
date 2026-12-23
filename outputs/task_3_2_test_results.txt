@@ -1,0 +1,24 @@
+test_all_20_project_classes_parse_cleanly (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_all_20_project_classes_parse_cleanly) ... ok
+test_extract_classification_1d_and_2d_single_batch (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_extract_classification_1d_and_2d_single_batch) ... ok
+test_extract_classification_from_logits (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_extract_classification_from_logits) ... ok
+test_invalid_prediction_vectors_rejected (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_invalid_prediction_vectors_rejected) ... ok
+test_loads_project_class_names_20_classes (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_loads_project_class_names_20_classes) ... ok
+test_parse_invalid_labels_raise_value_error (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_parse_invalid_labels_raise_value_error) ... ok
+test_parse_label_variants (tests.test_food_quality_inspector.TestClassNamesAndParsing.test_parse_label_variants) ... ok
+test_confidence_levels_and_boundaries (tests.test_food_quality_inspector.TestConfidenceAndQualityStatus.test_confidence_levels_and_boundaries) ... ok
+test_invalid_confidence_or_thresholds_raise (tests.test_food_quality_inspector.TestConfidenceAndQualityStatus.test_invalid_confidence_or_thresholds_raise) ... ok
+test_quality_status_decision_matrix (tests.test_food_quality_inspector.TestConfidenceAndQualityStatus.test_quality_status_decision_matrix) ... ok
+test_all_20_classes_across_confidence_bands (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_all_20_classes_across_confidence_bands)
+Verify produce type, freshness, confidence, and status for all 20 classes. ... ok
+test_cli_demo_and_prediction_file (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_cli_demo_and_prediction_file) ... ok
+test_cli_error_returns_nonzero (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_cli_error_returns_nonzero) ... ok
+test_convenience_function_and_label_mode (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_convenience_function_and_label_mode) ... ok
+test_exact_threshold_preserved_against_float_rounding (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_exact_threshold_preserved_against_float_rounding)
+Exact 0.80 and 0.60 top-1 values must stay High/Medium after normalization check. ... ok
+test_inspect_batch_and_save_json (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_inspect_batch_and_save_json) ... ok
+test_inspect_prediction_full_result_and_formatting (tests.test_food_quality_inspector.TestFoodQualityInspectorIntegration.test_inspect_prediction_full_result_and_formatting) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.091s
+
+OK

@@ -1,0 +1,46 @@
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : reports/preprocessing_preview.jpg
+Produce Type      : Apple
+Freshness         : Fresh
+Model Class       : Fresh_Apple
+Confidence Score  : 92.64% (0.9264) [High]
+----------------------------------------------------------
+Quality Status    : [PASS] Fresh - Good Quality
+Recommended Action: Approved for consumption, storage, or sale.
+Produce Breakdown : Fresh 92.64% | Rotten 3.08% | Other produce 4.29%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Fresh_Apple          (Apple, Fresh) -  92.64%
+  2. Rotten_Apple         (Apple, Rotten) -   3.08%
+  3. Fresh_Orange         (Orange, Fresh) -   1.29%
+==========================================================
+
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : reports/augmentation_preview.jpg
+Produce Type      : Apple
+Freshness         : Fresh
+Model Class       : Fresh_Apple
+Confidence Score  : 91.61% (0.9161) [High]
+----------------------------------------------------------
+Quality Status    : [PASS] Fresh - Good Quality
+Recommended Action: Approved for consumption, storage, or sale.
+Produce Breakdown : Fresh 91.61% | Rotten 1.74% | Other produce 6.65%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Fresh_Apple          (Apple, Fresh) -  91.61%
+  2. Fresh_Orange         (Orange, Fresh) -   3.26%
+  3. Fresh_Bellpepper     (Bell Pepper, Fresh) -   2.45%
+==========================================================
+
+INSPECTION SUMMARY
+--------------------------------------------------------------------------------------
+  #  Source                            Produce       Freshness  Confidence  Status    
+--------------------------------------------------------------------------------------
+  1  reports/preprocessing_preview.jpg Apple         Fresh          92.64%  PASS      
+  2  reports/augmentation_preview.jpg  Apple         Fresh          91.61%  PASS      
+--------------------------------------------------------------------------------------
+Total: 2 | PASS: 2 | REVIEW: 0 | REJECT: 0 | UNCERTAIN: 0

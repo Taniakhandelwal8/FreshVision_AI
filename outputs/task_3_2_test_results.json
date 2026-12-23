@@ -1,0 +1,875 @@
+{
+  "generated_at": "2026-12-23T14:39:19.724396+00:00",
+  "unittest": {
+    "tests_run": 17,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "matrix_checks": {
+    "total_scenarios": 100,
+    "fresh_count": 50,
+    "rotten_count": 50,
+    "status_counts": {
+      "PASS": 20,
+      "REVIEW": 40,
+      "REJECT": 20,
+      "UNCERTAIN": 20
+    },
+    "unique_produce_types": [
+      "Apple",
+      "Banana",
+      "Bell Pepper",
+      "Carrot",
+      "Cucumber",
+      "Mango",
+      "Orange",
+      "Potato",
+      "Strawberry",
+      "Tomato"
+    ]
+  },
+  "scenarios": [
+    {
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Banana",
+      "produce_type": "Banana",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Banana",
+      "produce_type": "Banana",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Banana",
+      "produce_type": "Banana",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Banana",
+      "produce_type": "Banana",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Banana",
+      "produce_type": "Banana",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Mango",
+      "produce_type": "Mango",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Mango",
+      "produce_type": "Mango",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Mango",
+      "produce_type": "Mango",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Mango",
+      "produce_type": "Mango",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Mango",
+      "produce_type": "Mango",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Orange",
+      "produce_type": "Orange",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Orange",
+      "produce_type": "Orange",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Orange",
+      "produce_type": "Orange",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Orange",
+      "produce_type": "Orange",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Orange",
+      "produce_type": "Orange",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Potato",
+      "produce_type": "Potato",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Potato",
+      "produce_type": "Potato",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Potato",
+      "produce_type": "Potato",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Potato",
+      "produce_type": "Potato",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Potato",
+      "produce_type": "Potato",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Fresh_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Fresh",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Fresh",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "PASS"
+    },
+    {
+      "class_label": "Fresh_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Fresh",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Fresh",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Fresh_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Fresh",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Apple",
+      "produce_type": "Apple",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Apple",
+      "produce_type": "Apple",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Apple",
+      "produce_type": "Apple",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Apple",
+      "produce_type": "Apple",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Apple",
+      "produce_type": "Apple",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Banana",
+      "produce_type": "Banana",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Banana",
+      "produce_type": "Banana",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Banana",
+      "produce_type": "Banana",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Banana",
+      "produce_type": "Banana",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Banana",
+      "produce_type": "Banana",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Cucumber",
+      "produce_type": "Cucumber",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Mango",
+      "produce_type": "Mango",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Mango",
+      "produce_type": "Mango",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Mango",
+      "produce_type": "Mango",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Mango",
+      "produce_type": "Mango",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Mango",
+      "produce_type": "Mango",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Orange",
+      "produce_type": "Orange",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Orange",
+      "produce_type": "Orange",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Orange",
+      "produce_type": "Orange",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Orange",
+      "produce_type": "Orange",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Orange",
+      "produce_type": "Orange",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Potato",
+      "produce_type": "Potato",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Potato",
+      "produce_type": "Potato",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Potato",
+      "produce_type": "Potato",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Potato",
+      "produce_type": "Potato",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Potato",
+      "produce_type": "Potato",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Strawberry",
+      "produce_type": "Strawberry",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    },
+    {
+      "class_label": "Rotten_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Rotten",
+      "confidence_percent": 92.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Rotten",
+      "confidence_percent": 80.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT"
+    },
+    {
+      "class_label": "Rotten_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Rotten",
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Rotten",
+      "confidence_percent": 60.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW"
+    },
+    {
+      "class_label": "Rotten_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Rotten",
+      "confidence_percent": 45.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN"
+    }
+  ],
+  "environment": {
+    "python": "3.14.3",
+    "venv": "venv/",
+    "tensorflow_cpu": "2.22.1",
+    "keras": "3.16.0",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5"
+  },
+  "live_inference": {
+    "model": "models/freshvision_efficientnet_finetuned.keras",
+    "model_loaded": true,
+    "total_samples": 2,
+    "status_counts": {
+      "PASS": 2,
+      "REVIEW": 0,
+      "REJECT": 0,
+      "UNCERTAIN": 0
+    },
+    "samples": [
+      {
+        "source": "reports/preprocessing_preview.jpg",
+        "produce_type": "Apple",
+        "freshness": "Fresh",
+        "class_label": "Fresh_Apple",
+        "confidence_percent": 92.64,
+        "confidence_level": "High",
+        "quality_status": "PASS"
+      },
+      {
+        "source": "reports/augmentation_preview.jpg",
+        "produce_type": "Apple",
+        "freshness": "Fresh",
+        "class_label": "Fresh_Apple",
+        "confidence_percent": 91.61,
+        "confidence_level": "High",
+        "quality_status": "PASS"
+      }
+    ],
+    "dataset_note": "No full data/ folder in repo; tested live inference on the 2 real sample produce images present in reports/."
+  }
+}

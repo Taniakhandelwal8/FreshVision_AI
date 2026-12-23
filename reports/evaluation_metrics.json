@@ -1,0 +1,31 @@
+{
+    "test_loss": 0.5147608518600464,
+    "test_accuracy": 0.83125,
+    "precision_macro": 0.8561985236985237,
+    "recall_macro": 0.83125,
+    "f1_score_macro": 0.8259491583407993,
+    "total_test_images": 160,
+    "number_of_classes": 20,
+    "class_names": [
+        "Fresh_Apple",
+        "Fresh_Banana",
+        "Fresh_Bellpepper",
+        "Fresh_Carrot",
+        "Fresh_Cucumber",
+        "Fresh_Mango",
+        "Fresh_Orange",
+        "Fresh_Potato",
+        "Fresh_Strawberry",
+        "Fresh_Tomato",
+        "Rotten_Apple",
+        "Rotten_Banana",
+        "Rotten_Bellpepper",
+        "Rotten_Carrot",
+        "Rotten_Cucumber",
+        "Rotten_Mango",
+        "Rotten_Orange",
+        "Rotten_Potato",
+        "Rotten_Strawberry",
+        "Rotten_Tomato"
+    ]
+}
