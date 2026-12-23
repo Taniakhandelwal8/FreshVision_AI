@@ -1,0 +1,113 @@
+NOTE: Synthetic demo scenarios exercising every Task 3.2 quality status.
+  PASS      = High-confidence Fresh  (>= 80%)
+  REJECT    = High-confidence Rotten (>= 80%)
+  REVIEW    = Medium confidence      (60% - 79.99%)
+  UNCERTAIN = Low confidence         (< 60%)
+These are intentional demo inputs, not failed model tests.
+
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : demo_fresh_apple.jpg
+Produce Type      : Apple
+Freshness         : Fresh
+Model Class       : Fresh_Apple
+Confidence Score  : 94.00% (0.9400) [High]
+----------------------------------------------------------
+Quality Status    : [PASS] Fresh - Good Quality
+Recommended Action: Approved for consumption, storage, or sale.
+Produce Breakdown : Fresh 94.00% | Rotten 2.00% | Other produce 4.00%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Fresh_Apple          (Apple, Fresh) -  94.00%
+  2. Rotten_Apple         (Apple, Rotten) -   2.00%
+  3. Fresh_Tomato         (Tomato, Fresh) -   1.00%
+==========================================================
+
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : demo_rotten_tomato.jpg
+Produce Type      : Tomato
+Freshness         : Rotten
+Model Class       : Rotten_Tomato
+Confidence Score  : 89.00% (0.8900) [High]
+----------------------------------------------------------
+Quality Status    : [REJECT] Rotten - Poor Quality
+Recommended Action: Not suitable for consumption or sale. Remove and discard spoiled produce.
+Produce Breakdown : Fresh 5.00% | Rotten 89.00% | Other produce 6.00%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Rotten_Tomato        (Tomato, Rotten) -  89.00%
+  2. Fresh_Tomato         (Tomato, Fresh) -   5.00%
+  3. Rotten_Apple         (Apple, Rotten) -   2.00%
+==========================================================
+
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : demo_bellpepper.jpg
+Produce Type      : Bell Pepper
+Freshness         : Fresh
+Model Class       : Fresh_Bellpepper
+Confidence Score  : 72.00% (0.7200) [Medium]
+----------------------------------------------------------
+Quality Status    : [REVIEW] Likely Fresh - Verify Quality
+Recommended Action: Appears fresh with moderate confidence. Perform a quick visual check.
+Produce Breakdown : Fresh 72.00% | Rotten 14.00% | Other produce 14.00%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Fresh_Bellpepper     (Bell Pepper, Fresh) -  72.00%
+  2. Rotten_Bellpepper    (Bell Pepper, Rotten) -  14.00%
+  3. Fresh_Tomato         (Tomato, Fresh) -   5.00%
+==========================================================
+
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : demo_carrot.jpg
+Produce Type      : Carrot
+Freshness         : Rotten
+Model Class       : Rotten_Carrot
+Confidence Score  : 67.00% (0.6700) [Medium]
+----------------------------------------------------------
+Quality Status    : [REVIEW] Likely Rotten - Inspect Closely
+Recommended Action: Shows signs of spoilage with moderate confidence. Inspect manually before deciding.
+Produce Breakdown : Fresh 21.00% | Rotten 67.00% | Other produce 12.00%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Rotten_Carrot        (Carrot, Rotten) -  67.00%
+  2. Fresh_Carrot         (Carrot, Fresh) -  21.00%
+  3. Rotten_Potato        (Potato, Rotten) -   4.00%
+==========================================================
+
+==========================================================
+FRESHVISION AI - FOOD QUALITY INSPECTION REPORT
+==========================================================
+Source            : demo_ambiguous_mango.jpg
+Produce Type      : Mango
+Freshness         : Fresh
+Model Class       : Fresh_Mango
+Confidence Score  : 44.00% (0.4400) [Low]
+----------------------------------------------------------
+Quality Status    : [UNCERTAIN] Uncertain - Manual Inspection Required
+Recommended Action: Model confidence is low. Re-scan with clearer lighting or inspect manually.
+Produce Breakdown : Fresh 44.00% | Rotten 31.00% | Other produce 25.00%
+----------------------------------------------------------
+Top 3 Predictions:
+  1. Fresh_Mango          (Mango, Fresh) -  44.00%
+  2. Rotten_Mango         (Mango, Rotten) -  31.00%
+  3. Fresh_Orange         (Orange, Fresh) -  11.00%
+==========================================================
+
+INSPECTION SUMMARY
+-----------------------------------------------------------------------------
+  #  Source                   Produce       Freshness  Confidence  Status    
+-----------------------------------------------------------------------------
+  1  demo_fresh_apple.jpg     Apple         Fresh          94.00%  PASS      
+  2  demo_rotten_tomato.jpg   Tomato        Rotten         89.00%  REJECT    
+  3  demo_bellpepper.jpg      Bell Pepper   Fresh          72.00%  REVIEW    
+  4  demo_carrot.jpg          Carrot        Rotten         67.00%  REVIEW    
+  5  demo_ambiguous_mango.jpg Mango         Fresh          44.00%  UNCERTAIN 
+-----------------------------------------------------------------------------
+Total: 5 | PASS: 1 | REVIEW: 2 | REJECT: 1 | UNCERTAIN: 1

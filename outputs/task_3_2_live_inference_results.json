@@ -1,0 +1,94 @@
+{
+  "total_inspections": 2,
+  "generated_at": "2026-12-23T14:35:50.368182+00:00",
+  "results": [
+    {
+      "source": "reports/preprocessing_preview.jpg",
+      "class_index": 0,
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence": 0.926361,
+      "confidence_percent": 92.64,
+      "confidence_level": "High",
+      "quality_status": "PASS",
+      "status_label": "Fresh - Good Quality",
+      "recommended_action": "Approved for consumption, storage, or sale.",
+      "produce_freshness_scores": {
+        "Fresh": 0.926361,
+        "Rotten": 0.030754
+      },
+      "top_predictions": [
+        {
+          "class_index": 0,
+          "class_label": "Fresh_Apple",
+          "produce_type": "Apple",
+          "freshness": "Fresh",
+          "confidence": 0.926361,
+          "confidence_percent": 92.64
+        },
+        {
+          "class_index": 10,
+          "class_label": "Rotten_Apple",
+          "produce_type": "Apple",
+          "freshness": "Rotten",
+          "confidence": 0.030754,
+          "confidence_percent": 3.08
+        },
+        {
+          "class_index": 6,
+          "class_label": "Fresh_Orange",
+          "produce_type": "Orange",
+          "freshness": "Fresh",
+          "confidence": 0.012908,
+          "confidence_percent": 1.29
+        }
+      ],
+      "inspected_at": "2026-12-23T14:35:50.365889+00:00"
+    },
+    {
+      "source": "reports/augmentation_preview.jpg",
+      "class_index": 0,
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence": 0.916135,
+      "confidence_percent": 91.61,
+      "confidence_level": "High",
+      "quality_status": "PASS",
+      "status_label": "Fresh - Good Quality",
+      "recommended_action": "Approved for consumption, storage, or sale.",
+      "produce_freshness_scores": {
+        "Fresh": 0.916135,
+        "Rotten": 0.017352
+      },
+      "top_predictions": [
+        {
+          "class_index": 0,
+          "class_label": "Fresh_Apple",
+          "produce_type": "Apple",
+          "freshness": "Fresh",
+          "confidence": 0.916135,
+          "confidence_percent": 91.61
+        },
+        {
+          "class_index": 6,
+          "class_label": "Fresh_Orange",
+          "produce_type": "Orange",
+          "freshness": "Fresh",
+          "confidence": 0.032595,
+          "confidence_percent": 3.26
+        },
+        {
+          "class_index": 2,
+          "class_label": "Fresh_Bellpepper",
+          "produce_type": "Bell Pepper",
+          "freshness": "Fresh",
+          "confidence": 0.024456,
+          "confidence_percent": 2.45
+        }
+      ],
+      "inspected_at": "2026-12-23T14:35:50.365968+00:00"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "total_inspections": 5,
+  "generated_at": "2026-12-23T14:23:12.035846+00:00",
+  "results": [
+    {
+      "source": "demo_fresh_apple.jpg",
+      "class_index": 0,
+      "class_label": "Fresh_Apple",
+      "produce_type": "Apple",
+      "freshness": "Fresh",
+      "confidence": 0.94,
+      "confidence_percent": 94.0,
+      "confidence_level": "High",
+      "quality_status": "PASS",
+      "status_label": "Fresh - Good Quality",
+      "recommended_action": "Approved for consumption, storage, or sale.",
+      "produce_freshness_scores": {
+        "Fresh": 0.94,
+        "Rotten": 0.02
+      },
+      "top_predictions": [
+        {
+          "class_index": 0,
+          "class_label": "Fresh_Apple",
+          "produce_type": "Apple",
+          "freshness": "Fresh",
+          "confidence": 0.94,
+          "confidence_percent": 94.0
+        },
+        {
+          "class_index": 10,
+          "class_label": "Rotten_Apple",
+          "produce_type": "Apple",
+          "freshness": "Rotten",
+          "confidence": 0.02,
+          "confidence_percent": 2.0
+        },
+        {
+          "class_index": 9,
+          "class_label": "Fresh_Tomato",
+          "produce_type": "Tomato",
+          "freshness": "Fresh",
+          "confidence": 0.01,
+          "confidence_percent": 1.0
+        }
+      ],
+      "inspected_at": "2026-12-23T14:23:12.032935+00:00"
+    },
+    {
+      "source": "demo_rotten_tomato.jpg",
+      "class_index": 19,
+      "class_label": "Rotten_Tomato",
+      "produce_type": "Tomato",
+      "freshness": "Rotten",
+      "confidence": 0.89,
+      "confidence_percent": 89.0,
+      "confidence_level": "High",
+      "quality_status": "REJECT",
+      "status_label": "Rotten - Poor Quality",
+      "recommended_action": "Not suitable for consumption or sale. Remove and discard spoiled produce.",
+      "produce_freshness_scores": {
+        "Fresh": 0.05,
+        "Rotten": 0.89
+      },
+      "top_predictions": [
+        {
+          "class_index": 19,
+          "class_label": "Rotten_Tomato",
+          "produce_type": "Tomato",
+          "freshness": "Rotten",
+          "confidence": 0.89,
+          "confidence_percent": 89.0
+        },
+        {
+          "class_index": 9,
+          "class_label": "Fresh_Tomato",
+          "produce_type": "Tomato",
+          "freshness": "Fresh",
+          "confidence": 0.05,
+          "confidence_percent": 5.0
+        },
+        {
+          "class_index": 10,
+          "class_label": "Rotten_Apple",
+          "produce_type": "Apple",
+          "freshness": "Rotten",
+          "confidence": 0.02,
+          "confidence_percent": 2.0
+        }
+      ],
+      "inspected_at": "2026-12-23T14:23:12.032994+00:00"
+    },
+    {
+      "source": "demo_bellpepper.jpg",
+      "class_index": 2,
+      "class_label": "Fresh_Bellpepper",
+      "produce_type": "Bell Pepper",
+      "freshness": "Fresh",
+      "confidence": 0.72,
+      "confidence_percent": 72.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW",
+      "status_label": "Likely Fresh - Verify Quality",
+      "recommended_action": "Appears fresh with moderate confidence. Perform a quick visual check.",
+      "produce_freshness_scores": {
+        "Fresh": 0.72,
+        "Rotten": 0.14
+      },
+      "top_predictions": [
+        {
+          "class_index": 2,
+          "class_label": "Fresh_Bellpepper",
+          "produce_type": "Bell Pepper",
+          "freshness": "Fresh",
+          "confidence": 0.72,
+          "confidence_percent": 72.0
+        },
+        {
+          "class_index": 12,
+          "class_label": "Rotten_Bellpepper",
+          "produce_type": "Bell Pepper",
+          "freshness": "Rotten",
+          "confidence": 0.14,
+          "confidence_percent": 14.0
+        },
+        {
+          "class_index": 9,
+          "class_label": "Fresh_Tomato",
+          "produce_type": "Tomato",
+          "freshness": "Fresh",
+          "confidence": 0.05,
+          "confidence_percent": 5.0
+        }
+      ],
+      "inspected_at": "2026-12-23T14:23:12.033033+00:00"
+    },
+    {
+      "source": "demo_carrot.jpg",
+      "class_index": 13,
+      "class_label": "Rotten_Carrot",
+      "produce_type": "Carrot",
+      "freshness": "Rotten",
+      "confidence": 0.67,
+      "confidence_percent": 67.0,
+      "confidence_level": "Medium",
+      "quality_status": "REVIEW",
+      "status_label": "Likely Rotten - Inspect Closely",
+      "recommended_action": "Shows signs of spoilage with moderate confidence. Inspect manually before deciding.",
+      "produce_freshness_scores": {
+        "Fresh": 0.21,
+        "Rotten": 0.67
+      },
+      "top_predictions": [
+        {
+          "class_index": 13,
+          "class_label": "Rotten_Carrot",
+          "produce_type": "Carrot",
+          "freshness": "Rotten",
+          "confidence": 0.67,
+          "confidence_percent": 67.0
+        },
+        {
+          "class_index": 3,
+          "class_label": "Fresh_Carrot",
+          "produce_type": "Carrot",
+          "freshness": "Fresh",
+          "confidence": 0.21,
+          "confidence_percent": 21.0
+        },
+        {
+          "class_index": 17,
+          "class_label": "Rotten_Potato",
+          "produce_type": "Potato",
+          "freshness": "Rotten",
+          "confidence": 0.04,
+          "confidence_percent": 4.0
+        }
+      ],
+      "inspected_at": "2026-12-23T14:23:12.033064+00:00"
+    },
+    {
+      "source": "demo_ambiguous_mango.jpg",
+      "class_index": 5,
+      "class_label": "Fresh_Mango",
+      "produce_type": "Mango",
+      "freshness": "Fresh",
+      "confidence": 0.44,
+      "confidence_percent": 44.0,
+      "confidence_level": "Low",
+      "quality_status": "UNCERTAIN",
+      "status_label": "Uncertain - Manual Inspection Required",
+      "recommended_action": "Model confidence is low. Re-scan with clearer lighting or inspect manually.",
+      "produce_freshness_scores": {
+        "Fresh": 0.44,
+        "Rotten": 0.31
+      },
+      "top_predictions": [
+        {
+          "class_index": 5,
+          "class_label": "Fresh_Mango",
+          "produce_type": "Mango",
+          "freshness": "Fresh",
+          "confidence": 0.44,
+          "confidence_percent": 44.0
+        },
+        {
+          "class_index": 15,
+          "class_label": "Rotten_Mango",
+          "produce_type": "Mango",
+          "freshness": "Rotten",
+          "confidence": 0.31,
+          "confidence_percent": 31.0
+        },
+        {
+          "class_index": 6,
+          "class_label": "Fresh_Orange",
+          "produce_type": "Orange",
+          "freshness": "Fresh",
+          "confidence": 0.11,
+          "confidence_percent": 11.0
+        }
+      ],
+      "inspected_at": "2026-12-23T14:23:12.033093+00:00"
+    }
+  ]
+}
