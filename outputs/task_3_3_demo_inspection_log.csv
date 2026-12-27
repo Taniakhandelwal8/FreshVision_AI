@@ -1,0 +1,6 @@
+﻿inspection_id,date_time,source,food_item,model_class,freshness_classification,quality_status,confidence_score,confidence_percent,confidence_level,inspection_result,recommended_action,fresh_probability_percent,rotten_probability_percent
+FV-20261226-0001,2026-12-26 08:36:23 UTC,demo_fresh_apple.jpg,Apple,Fresh_Apple,Fresh,PASS,0.9400,94.00,High,Fresh - Good Quality,"Approved for consumption, storage, or sale.",94.00,2.00
+FV-20261226-0002,2026-12-26 08:36:23 UTC,demo_rotten_tomato.jpg,Tomato,Rotten_Tomato,Rotten,REJECT,0.8900,89.00,High,Rotten - Poor Quality,Not suitable for consumption or sale. Remove and discard spoiled produce.,5.00,89.00
+FV-20261226-0003,2026-12-26 08:36:23 UTC,demo_bellpepper.jpg,Bell Pepper,Fresh_Bellpepper,Fresh,REVIEW,0.7200,72.00,Medium,Likely Fresh - Verify Quality,Appears fresh with moderate confidence. Perform a quick visual check.,72.00,14.00
+FV-20261226-0004,2026-12-26 08:36:23 UTC,demo_carrot.jpg,Carrot,Rotten_Carrot,Rotten,REVIEW,0.6700,67.00,Medium,Likely Rotten - Inspect Closely,Shows signs of spoilage with moderate confidence. Inspect manually before deciding.,21.00,67.00
+FV-20261226-0005,2026-12-26 08:36:23 UTC,demo_ambiguous_mango.jpg,Mango,Fresh_Mango,Fresh,UNCERTAIN,0.4400,44.00,Low,Uncertain - Manual Inspection Required,Model confidence is low. Re-scan with clearer lighting or inspect manually.,44.00,31.00
