@@ -1,0 +1,3 @@
+﻿inspection_id,date_time,source,food_item,model_class,freshness_classification,quality_status,confidence_score,confidence_percent,confidence_level,inspection_result,recommended_action,fresh_probability_percent,rotten_probability_percent
+FV-20261223-0001,2026-12-23 14:35:50 UTC,reports/preprocessing_preview.jpg,Apple,Fresh_Apple,Fresh,PASS,0.9264,92.64,High,Fresh - Good Quality,"Approved for consumption, storage, or sale.",92.64,3.08
+FV-20261223-0002,2026-12-23 14:35:50 UTC,reports/augmentation_preview.jpg,Apple,Fresh_Apple,Fresh,PASS,0.9161,91.61,High,Fresh - Good Quality,"Approved for consumption, storage, or sale.",91.61,1.74

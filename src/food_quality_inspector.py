@@ -28,6 +28,7 @@ import numpy as np
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CLASS_NAMES_PATH = PROJECT_ROOT / "models" / "class_names.json"
+DEFAULT_MODEL_PATH = PROJECT_ROOT / "models" / "freshvision_efficientnet_finetuned.keras"
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "outputs"
 
 DEFAULT_HIGH_CONFIDENCE_THRESHOLD = 0.80
@@ -816,12 +817,75 @@ def _inspect_json_file(
     raise ValueError(f"Unsupported prediction JSON format in {prediction_file}")
 
 
+def inspect_images(
+    image_paths: Sequence[str | Path],
+    *,
+    model: Any | None = None,
+    model_path: Path | str = DEFAULT_MODEL_PATH,
+    inspector: FoodQualityInspector | None = None,
+    class_names_path: Path | str = DEFAULT_CLASS_NAMES_PATH,
+) -> list[InspectionResult]:
+    """Run live TensorFlow model inference on image file(s) and inspect results."""
+    if not image_paths:
+        raise ValueError("Provide at least one image path to inspect.")
+
+    paths = [Path(p) for p in image_paths]
+    for path in paths:
+        if not path.is_file():
+            raise FileNotFoundError(f"Image file not found: {path}")
+
+    import tensorflow as tf
+    from PIL import Image, UnidentifiedImageError
+
+    active_inspector = inspector or FoodQualityInspector(class_names_path=class_names_path)
+
+    if model is None:
+        resolved_model = Path(model_path)
+        if not resolved_model.is_file():
+            raise FileNotFoundError(f"Model file not found: {resolved_model}")
+        active_model = tf.keras.models.load_model(resolved_model, compile=False)
+    else:
+        active_model = model
+
+    input_shape = active_model.input_shape
+    if isinstance(input_shape, list):
+        input_shape = input_shape[0]
+    target_h = int(input_shape[1]) if len(input_shape) == 4 and isinstance(input_shape[1], int) else 224
+    target_w = int(input_shape[2]) if len(input_shape) == 4 and isinstance(input_shape[2], int) else 224
+
+    arrays: list[np.ndarray] = []
+    sources: list[str] = []
+    for path in paths:
+        try:
+            with Image.open(path) as img:
+                rgb = img.convert("RGB").resize((target_w, target_h), Image.Resampling.LANCZOS)
+                arrays.append(np.asarray(rgb, dtype=np.float32))
+        except (UnidentifiedImageError, OSError) as exc:
+            raise ValueError(f"Could not read image file {path}: {exc}") from exc
+        resolved = path.resolve()
+        try:
+            display_source = resolved.relative_to(PROJECT_ROOT).as_posix()
+        except ValueError:
+            display_source = str(path)
+        sources.append(display_source)
+
+    batch = np.stack(arrays, axis=0)
+    predictions = active_model.predict(batch, verbose=0)
+    return active_inspector.inspect_batch(predictions, sources=sources)
+
+
 def build_arg_parser() -> argparse.ArgumentParser:
-    """Create the CLI argument parser for Task 3.2 inspection."""
+    """Create the CLI argument parser for Task 3.2/3.3 inspection."""
     parser = argparse.ArgumentParser(
-        description="FreshVision AI - Food Quality Inspection Logic (Task 3.2)"
+        description="FreshVision AI - Food Quality Inspection Logic & Report Export"
     )
     mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument(
+        "--image",
+        type=Path,
+        nargs="+",
+        help="Path(s) to produce image(s) for live TensorFlow model inspection.",
+    )
     mode.add_argument(
         "--demo",
         action="store_true",
@@ -838,6 +902,12 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="Predicted class label (e.g. Fresh_Apple). Requires --confidence.",
     )
 
+    parser.add_argument(
+        "--model",
+        type=Path,
+        default=DEFAULT_MODEL_PATH,
+        help=f"Path to saved Keras model for --image mode (default: {DEFAULT_MODEL_PATH}).",
+    )
     parser.add_argument(
         "--confidence",
         type=float,
@@ -896,11 +966,33 @@ def build_arg_parser() -> argparse.ArgumentParser:
         default=None,
         help="Optional text file path to save formatted inspection output.",
     )
+    parser.add_argument(
+        "--csv-output",
+        type=Path,
+        default=None,
+        help="Optional CSV file path to export an Excel-compatible inspection log (Task 3.3.1).",
+    )
+    parser.add_argument(
+        "--pdf-output",
+        type=Path,
+        default=None,
+        help="Optional PDF file path to export a branded inspection report (Task 3.3.2).",
+    )
+    parser.add_argument(
+        "--append-csv",
+        action="store_true",
+        help="Append rows to --csv-output instead of overwriting an existing CSV log.",
+    )
+    parser.add_argument(
+        "--include-images",
+        action="store_true",
+        help="Embed local source image thumbnails when exporting --pdf-output.",
+    )
     return parser
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    """CLI entry point for testing and demonstrating Task 3.2."""
+    """CLI entry point for FreshVision AI inspection and report export."""
     parser = build_arg_parser()
     args = parser.parse_args(argv)
 
@@ -915,7 +1007,14 @@ def main(argv: Sequence[str] | None = None) -> int:
             top_k=args.top_k,
         )
 
-        if args.demo:
+        if args.image is not None:
+            results = inspect_images(
+                args.image,
+                model_path=args.model,
+                inspector=inspector,
+                class_names_path=args.class_names,
+            )
+        elif args.demo:
             demo_preds, demo_sources = _build_demo_predictions(inspector.class_names)
             results = inspector.inspect_batch(demo_preds, sources=demo_sources)
         elif args.prediction_file is not None:
@@ -960,6 +1059,24 @@ def main(argv: Sequence[str] | None = None) -> int:
             results[0] if len(results) == 1 else results
         )
         inspector.save_results(payload, args.output)
+
+    if args.csv_output is not None or args.pdf_output is not None:
+        try:
+            from src.report_generator import ReportGenerationError, export_inspection_reports
+
+            exported = export_inspection_reports(
+                results,
+                csv_path=args.csv_output,
+                pdf_path=args.pdf_output,
+                append_csv=args.append_csv,
+                include_images=args.include_images,
+            )
+            if args.format == "text":
+                for kind, out_path in exported.items():
+                    print(f"Saved {kind.upper()} report: {out_path} ({out_path.stat().st_size} bytes)")
+        except (ValueError, TypeError, ReportGenerationError, OSError) as exc:
+            print(f"Error generating report: {exc}", file=sys.stderr)
+            return 1
 
     if args.format in ("text", "both"):
         print(formatted_text)
